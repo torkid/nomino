@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "527643338194",
+    "project_id": "csm-apps-a342c",
+    "storage_bucket": "csm-apps-a342c.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:527643338194:android:6a0b0304cbade6f7dc140b",
+        "android_client_info": {
+          "package_name": "com.csm.play.point"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "527643338194-a0804nrumqcccpiqcggkd02n75i3m0hs.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.csm.play.point",
+            "certificate_hash": "d2d2727ac4318e15686f9d4865b009fbc07c700a"
+          }
+        },
+        {
+          "client_id": "527643338194-bq9el22qvrgk3d387u0akuvlfbmhtn9s.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA1xIRmhHW3O8jNi2Hcv131kLp6lFKy9jQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "527643338194-bq9el22qvrgk3d387u0akuvlfbmhtn9s.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
